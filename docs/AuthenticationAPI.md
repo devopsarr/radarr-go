@@ -32,7 +32,7 @@ func main() {
 	returnUrl := "returnUrl_example" // string |  (optional)
 	username := "username_example" // string |  (optional)
 	password := "password_example" // string |  (optional)
-	rememberMe := "rememberMe_example" // string |  (optional)
+	rememberMe := true // bool |  (optional)
 
 	configuration := radarrClient.NewConfiguration()
 	apiClient := radarrClient.NewAPIClient(configuration)
@@ -58,7 +58,7 @@ Name | Type | Description  | Notes
  **returnUrl** | **string** |  | 
  **username** | **string** |  | 
  **password** | **string** |  | 
- **rememberMe** | **string** |  | 
+ **rememberMe** | **bool** |  | 
 
 ### Return type
 
@@ -80,7 +80,7 @@ Name | Type | Description  | Notes
 
 ## GetLoginSso
 
-> GetLoginSso(ctx).ReturnUrl(returnUrl).Execute()
+> GetLoginSso(ctx).ReturnUrl(returnUrl).RememberMe(rememberMe).Execute()
 
 
 
@@ -98,10 +98,11 @@ import (
 
 func main() {
 	returnUrl := "returnUrl_example" // string |  (optional)
+	rememberMe := true // bool |  (optional) (default to false)
 
 	configuration := radarrClient.NewConfiguration()
 	apiClient := radarrClient.NewAPIClient(configuration)
-	r, err := apiClient.AuthenticationAPI.GetLoginSso(context.Background()).ReturnUrl(returnUrl).Execute()
+	r, err := apiClient.AuthenticationAPI.GetLoginSso(context.Background()).ReturnUrl(returnUrl).RememberMe(rememberMe).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `AuthenticationAPI.GetLoginSso``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -121,6 +122,7 @@ Other parameters are passed through a pointer to a apiGetLoginSsoRequest struct 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **returnUrl** | **string** |  | 
+ **rememberMe** | **bool** |  | [default to false]
 
 ### Return type
 

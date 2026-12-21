@@ -20,6 +20,8 @@ Name | Type | Description | Notes
 **RunTime** | Pointer to **NullableString** |  | [optional] 
 **ScanType** | Pointer to **NullableString** |  | [optional] 
 **Subtitles** | Pointer to **NullableString** |  | [optional] 
+**AudioStreams** | Pointer to [**[]MediaInfoAudioStreamResource**](MediaInfoAudioStreamResource.md) |  | [optional] 
+**SubtitleStreams** | Pointer to [**[]MediaInfoSubtitleStreamResource**](MediaInfoSubtitleStreamResource.md) |  | [optional] 
 
 ## Methods
 
@@ -530,6 +532,76 @@ HasSubtitles returns a boolean if a field has been set.
 `func (o *MediaInfoResource) UnsetSubtitles()`
 
 UnsetSubtitles ensures that no value is present for Subtitles, not even an explicit nil
+### GetAudioStreams
+
+`func (o *MediaInfoResource) GetAudioStreams() []MediaInfoAudioStreamResource`
+
+GetAudioStreams returns the AudioStreams field if non-nil, zero value otherwise.
+
+### GetAudioStreamsOk
+
+`func (o *MediaInfoResource) GetAudioStreamsOk() (*[]MediaInfoAudioStreamResource, bool)`
+
+GetAudioStreamsOk returns a tuple with the AudioStreams field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAudioStreams
+
+`func (o *MediaInfoResource) SetAudioStreams(v []MediaInfoAudioStreamResource)`
+
+SetAudioStreams sets AudioStreams field to given value.
+
+### HasAudioStreams
+
+`func (o *MediaInfoResource) HasAudioStreams() bool`
+
+HasAudioStreams returns a boolean if a field has been set.
+
+### SetAudioStreamsNil
+
+`func (o *MediaInfoResource) SetAudioStreamsNil(b bool)`
+
+ SetAudioStreamsNil sets the value for AudioStreams to be an explicit nil
+
+### UnsetAudioStreams
+`func (o *MediaInfoResource) UnsetAudioStreams()`
+
+UnsetAudioStreams ensures that no value is present for AudioStreams, not even an explicit nil
+### GetSubtitleStreams
+
+`func (o *MediaInfoResource) GetSubtitleStreams() []MediaInfoSubtitleStreamResource`
+
+GetSubtitleStreams returns the SubtitleStreams field if non-nil, zero value otherwise.
+
+### GetSubtitleStreamsOk
+
+`func (o *MediaInfoResource) GetSubtitleStreamsOk() (*[]MediaInfoSubtitleStreamResource, bool)`
+
+GetSubtitleStreamsOk returns a tuple with the SubtitleStreams field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSubtitleStreams
+
+`func (o *MediaInfoResource) SetSubtitleStreams(v []MediaInfoSubtitleStreamResource)`
+
+SetSubtitleStreams sets SubtitleStreams field to given value.
+
+### HasSubtitleStreams
+
+`func (o *MediaInfoResource) HasSubtitleStreams() bool`
+
+HasSubtitleStreams returns a boolean if a field has been set.
+
+### SetSubtitleStreamsNil
+
+`func (o *MediaInfoResource) SetSubtitleStreamsNil(b bool)`
+
+ SetSubtitleStreamsNil sets the value for SubtitleStreams to be an explicit nil
+
+### UnsetSubtitleStreams
+`func (o *MediaInfoResource) UnsetSubtitleStreams()`
+
+UnsetSubtitleStreams ensures that no value is present for SubtitleStreams, not even an explicit nil
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 
